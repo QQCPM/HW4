@@ -1,0 +1,185 @@
+================================================================================
+Sentiment Analysis using BERT Embeddings and Neural Network
+================================================================================
+
+Step 1: Loading BERT tokenizer and embedding model...
+BERT models loaded successfully!
+
+Step 2: Loading reviews.xlsx data...
+Loaded 2741 reviews
+Favorable: 1381 | Unfavorable: 1360
+
+Step 3: Extracting BERT embeddings for reviews (this may take a while)...
+Embeddings extracted! Shape: (2741, 768)
+
+Step 4: Splitting data into training (70%) and test (30%) sets...
+Training set: 1918 samples
+Test set: 823 samples
+
+Step 5: Creating and training 2-stage neural network...
+Epoch [10/50], Loss: 0.1306
+Epoch [20/50], Loss: 0.0638
+Epoch [30/50], Loss: 0.0511
+Epoch [40/50], Loss: 0.0148
+Epoch [50/50], Loss: 0.0055
+Training completed!
+
+Step 6: Evaluating model on test set...
+Test Set Accuracy: 0.9052 (90.52%)
+Correctly classified: 745 / 823
+
+Test Set Misclassifications:
+--------------------------------------------------------------------------------
+Error: [Great Subway, in fact it's so good when you come here every other Subway will not meet your expectations.] should be 1, was 0
+Error: [That just SCREAMS "LEGIT" in my book...somethat's also pretty rare here in Vegas.] should be 1, was 0
+Error: [Trumbull on I LOVE LUCY).  ] should be 1, was 0
+Error: [For the price this was a great deal.] should be 1, was 0
+Error: [PS the only scene in the movie that was cool is when the central character finds her room blown up.  ] should be 1, was 0
+Error: [Excellent starter wireless headset.] should be 0, was 1
+Error: [I'll be looking for a new earpiece.] should be 0, was 1
+Error: [I have seen many movies starring Jaclyn Smith, but my god this was one of her best, though it came out 12 years ago.  ] should be 1, was 0
+Error: [This was my first time and I can't wait until the next.] should be 1, was 0
+Error: [(It works!)] should be 1, was 0
+Error: [The chicken dishes are OK, the beef is like shoe leather.] should be 0, was 1
+Error: [A Lassie movie which should have been "put to sleep".... FOREVER.  ] should be 0, was 1
+Error: [Bela Lugosi was totally extraneous, intoning odd lines.  ] should be 0, was 1
+Error: [If you look for authentic Thai food, go else where.] should be 0, was 1
+Error: [I really wanted the Plantronics 510 to be the right one, but it has too many issues for me.The good] should be 0, was 1
+Error: [This is cool because most cases are just open there allowing the screen to get all scratched up.] should be 1, was 0
+Error: [If only someone involved with it knew how to string together narrative!  ] should be 0, was 1
+Error: [The internet access was fine, it the rare instance that it worked.] should be 0, was 1
+Error: [I guess I liked the details of his dysfunction--he was believable.  ] should be 1, was 0
+Error: [Filmiing was less expansive.  ] should be 0, was 1
+Error: [Cant say enough good things about this place.] should be 1, was 0
+Error: [Bacon is hella salty.] should be 1, was 0
+Error: [stay away from this store, be careful.] should be 0, was 1
+Error: [If you stay in Vegas you must get breakfast here at least once.] should be 1, was 0
+Error: [Those phones are working just fine now.] should be 1, was 0
+Error: [i'm glad i found this product on amazon it is hard to find, it wasn't high priced.] should be 1, was 0
+Error: [I usually don't like headbands but this one is very lightweight & doesn't mess up my hair.] should be 1, was 0
+Error: [A world better than 95% of the garbage in the theatres today.  ] should be 1, was 0
+Error: [good protection and does not make phone too bulky.] should be 1, was 0
+Error: [It looses connection to the phone even when it is within a couple feet between the two.] should be 0, was 1
+Error: [Hands down my favorite Italian restaurant!] should be 1, was 0
+Error: [I particularly remember my senses being assaulted by strident cords of music that would blare out with very little warning, and even less meaning.  ] should be 0, was 1
+Error: [$50 Down the drain.] should be 0, was 1
+Error: [It has everything you could want... suspense, drama, comedy, confusing subplots, native americans, brain eating... If you're looking for the be-all, end-all of brainsucking movies, look no further.  ] should be 1, was 0
+Error: [Waited and waited and waited.] should be 0, was 1
+Error: [These were so good we ordered them twice.] should be 1, was 0
+Error: [You'd have to have the IQ of particularly stupid mollusk not to see that one coming.  ] should be 0, was 1
+Error: [Def coming back to bowl next time] should be 1, was 0
+Error: [The last 15 minutes of movie are also not bad as well.  ] should be 1, was 0
+Error: [Steer clear of this product and go with the genuine Palm replacementr pens, which come in a three-pack.] should be 0, was 1
+Error: [The noise shield is incrediable.] should be 1, was 0
+Error: [Would come back again if I had a sushi craving while in Vegas.] should be 1, was 0
+Error: [I'd like to return it.] should be 0, was 1
+Error: [I don't know what kind it is but they have the best iced tea.] should be 1, was 0
+Error: [Even allowing for poor production values for the time (1971) and the format (some kind of mini-series), this is baaaaaad.  ] should be 0, was 1
+Error: [A very, very, very slow-moving, aimless movie about a distressed, drifting young man.  ] should be 0, was 1
+Error: [I didn't realize how wonderful the short really is until the last two scenes.  ] should be 1, was 0
+Error: [Kind of hard to mess up a steak but they did.] should be 0, was 1
+Error: [He came running after us when he realized my husband had left his sunglasses on the table.] should be 1, was 0
+Error: [Some applause should be given to the "prelude" however.  ] should be 1, was 0
+Error: [Tom Wilkinson broke my heart at the end... and everyone else's judging by the amount of fumbling for hankies and hands going up to faces among males and females alike.  ] should be 1, was 0
+Error: [I even dropped this phone into a stream and it was submerged for 15 seconds and it still works great!] should be 1, was 0
+Error: [Gets a signal when other Verizon phones won't.] should be 1, was 0
+Error: [This device is great in several situations:1.)] should be 1, was 0
+Error: [I ended up sliding it on the edge of my pants or back pockets instead.] should be 1, was 0
+Error: [The acting by the whole cast could be put on a scale and balanced perfectly between overacting and underacting.  ] should be 0, was 1
+Error: [clipping this to your belt will deffinitely make you feel like 50 cent's up-and-coming.] should be 1, was 0
+Error: [The whole experience was underwhelming, and I think we'll just go to Ninja Sushi next time.] should be 0, was 1
+Error: [I did not have any problem with this item and would order it again if needed.] should be 1, was 0
+Error: [If you do go see this movie, bring a pillow or a girlfriend/boyfriend to keep you occupied through out.  ] should be 0, was 1
+Error: [I got home to see the driest damn wings ever!] should be 0, was 1
+Error: [Of course the footage from the 70s was grainy, but that only enhanced the film.  ] should be 1, was 0
+Error: [wont work right or atleast for me.] should be 0, was 1
+Error: [The salad had just the right amount of sauce to not over power the scallop, which was perfectly cooked.] should be 1, was 0
+Error: [Returned 8 hours later.] should be 0, was 1
+Error: [Spend your money and time some place else.] should be 0, was 1
+Error: [The success of the film depends on the casting of Sydney Greenstreet as the Alexander Yardley character.  ] should be 1, was 0
+Error: [To those who find this movie intelligent or even masterful, I can only say - it's your intelligence and your imagination you obviously used to try and make some sense of this pitiful attempt (it's in our human nature to try and make sense of things) .  ] should be 0, was 1
+Error: [Well... Just if you keep thinking how bad it is.  ] should be 0, was 1
+Error: [I'm still infatuated with this phone.] should be 1, was 0
+Error: [I promise they won't disappoint.] should be 1, was 0
+Error: [I do love sushi, but I found Kabuki to be over-priced, over-hip and under-services.] should be 0, was 1
+Error: [WAAAAAAyyyyyyyyyy over rated is all I am saying.] should be 0, was 1
+Error: [Much less than the jawbone I was going to replace it with.] should be 1, was 0
+Error: [I won't say any more - I don't like spoilers, so I don't want to be one, but I believe this film is worth your time.  ] should be 1, was 0
+Error: [The menu had so much good stuff on it i could not decide!] should be 1, was 0
+Error: [Battery charge-life is quite long.] should be 1, was 0
+Error: [I put the latest OS on it (v1.15g), and it now likes to slow to a crawl and lock up every once in a while.] should be 0, was 1
+
+Total misclassifications: 78
+
+================================================================================
+Step 7: Evaluating model on tweets.xlsx...
+Loaded 100 tweets
+Positive: 50 | Negative: 50
+
+Extracting BERT embeddings for tweets...
+Embeddings extracted! Shape: (100, 768)
+
+Evaluating model on tweets...
+Tweets Accuracy: 0.6300 (63.00%)
+Correctly classified: 63 / 100
+
+Tweets Misclassifications:
+--------------------------------------------------------------------------------
+Error: [RT @warriorwoman91: I liked her and was happy when I heard she was going to be the moderator. Not anymore. #GOPDebate @megynkelly  https://…] should be 0, was 1
+Error: [Me reading my family's comments about how great the #GOPDebate was http://t.co/gIaGjPygXZ] should be 0, was 1
+Error: [Hey @ChrisChristie exploiting the tragedy of 9/11 for your own political gain is @rudygiulianiGOP's thing #GOPDebate] should be 0, was 1
+Error: [RT @feministabulous: It's not a competition, but how have we moved so far on gay rights but women's rights is worse than it's ever been? #G…] should be 0, was 1
+Error: [RT @HillaryClinton: Watch the #GOPdebate? Bet you feel like donating to a Democrat right about now. http://t.co/pGlQCqQgOP http://t.co/QP1e…] should be 0, was 1
+Error: [RT @LisaVikingstad: Ted Cruz at the #GOPDebate will be like Ted Cruz in bed. He will keep a confusingly sad look on his face and refuse to …] should be 0, was 1
+Error: [RT @AmyMek: The Torched has been passed -&gt;.@CandyCrowley is no longer the most Famous Political Assassin! Congratulations @megynkelly, U Wi…] should be 0, was 1
+Error: [RT @ali: After the Fox News #GOPDebate, we primary voters are none the wiser on the policy plans these folks are putting forth. Journalism …] should be 0, was 1
+Error: [RT @mgell: Trump is a cross between the shrug emoji and President Business from the Lego movie. #GOPDebate] should be 0, was 1
+Error: [RT @JamelleMyBelle: Meanwhile, in the White House...  #GOPDebate http://t.co/nouUUt5hKq] should be 0, was 1
+Error: [RT @ChuckNellis: I won't defend @FoxNews, they were FAR from fair OR balanced last night, but name calling is juvenile. #GOPDebate] should be 0, was 1
+Error: [RT @factcheckdotorg: .@JebBush said he cut FL taxes by $19B. But that includes cuts in estate taxes mandated by federal law. #GOPDebate. ht…] should be 0, was 1
+Error: [RT @AmyMek: Status 👉 Single 
+
+I broke up with @FoxNews last night!   Goodbye @megynkelly, @BretBaier &amp; Chris Wallace.
+
+#GOPDebate http://t.…] should be 0, was 1
+Error: [RT @TheJimHughes: If we want to stop sending foreign aid to places that burn our flag can we start with Berkeley? #GOPDebate] should be 0, was 1
+Error: [RT @Bipartisanism: Those saying "don't worry, Trump will NEVER be elected" need to remember we elected George Bush. Twice. #GOPDebate http:…] should be 0, was 1
+Error: [RT @HlLLARY: Oh, one more thing. Did anyone hear anything about affordable child care for working families last night in the #GOPDebate ? I…] should be 0, was 1
+Error: [RT @SnarkyDemo: #DonaldTrump said he???s not ???politically correct.???  Which, of course, is Trumpspeak for ???Let???s face it, I???m huge asshole.??? #???] should be 0, was 1
+Error: [RT @lolhayley: "The purpose of the military is to kill people and break things." - something an actual man running for president just said …] should be 0, was 1
+Error: [RT @ScottWalker: Didn't catch the full #GOPdebate last night. Here are some of Scott's best lines in 90 seconds. #Walker16 http://t.co/ZSfF…] should be 1, was 0
+Error: [RT @FrankLuntz: Before the #GOPDebate, 14 focus groupers said they had favorable view of Trump.
+
+After, only 3 saw him positively.  http://…] should be 1, was 0
+Error: [@marthamaccallum @billhemmer #gopdebate Bill and Martha were the A Team in the first debate. 2nd debate was an ambush.] should be 1, was 0
+Error: [RT @MelissaGracey: Credit for this joke goes to someone else but it is funny! #GOPDebate http://t.co/iCreDSSplR] should be 1, was 0
+Error: [Had a great time watching the #GOPDebate last night http://t.co/qCmxMU8MLP] should be 1, was 0
+Error: [RT @JohnKasich: John Kasich helped Ohioans create 350,000 new jobs. He can do it for America. #GOPDebate http://t.co/kBzfBJyp2C] should be 1, was 0
+Error: [Please help the Maryknoll Sisters replace windows in their convent https://t.co/fDgXG3VV13 #Catholic #gofundme #trcot #GOPDebate] should be 1, was 0
+Error: [Republicans Debate Economics: Rubio Wins, Bush Falters, Huckabee Exaggerates http://t.co/mOlloaQhWQ #GOPdebate #knowmorenotless @GPNAPLang] should be 1, was 0
+Error: [You're right Last I heard @SenSanders was that only women could give birth to s child. Has that changed? #GOPDebate  https://t.co/5HkCefp1hf] should be 1, was 0
+Error: [RT @TeamMarco: Marco nailed it on abortion. We must protect life. #GOPDebate http://t.co/Nn6S7dO22J] should be 1, was 0
+Error: [RT @SiteROI: @GovernorPerry fights back against "what will you do abt immigration" Q. Says border is porous, and that must be fixed first. …] should be 1, was 0
+Error: [#Trump is right about @megynkelly but really needs to study Matthew 7, verses 3-5. #GOPDebate  https://t.co/ygNprhiehV] should be 1, was 0
+Error: [RT @DanScavino: #GOPDebate Winner!
+Drudge 50% (187K) @realDonaldTrump 
+TIME 46% (25K) @realDonaldTrump 
+FOXSD 49% @realDonaldTrump http://t…] should be 1, was 0
+Error: [IMHO #GOPDebate 
+winners #MarcoRubio #Kasich #DonaldTrump 
+Losers #ScottWalker #RandPaul #BenCarson 
+All others were completely forgettable] should be 1, was 0
+Error: [RT @JohnKasich: SMALLER GOVT: Ohio government payroll is smaller than it's been in 3 decades. http://t.co/IGfIF4J1TT #GOPDebate http://t.co…] should be 1, was 0
+Error: [#rubio still my preference but i can see point of his critics over opportunism, inconsistency #gopdebate] should be 1, was 0
+Error: [Did @realDonaldTrump ever tell @megynkelly to go wait in the car? Her bad attitude suggests it. #WarOnWomen #GOPDebate] should be 1, was 0
+Error: [#GOPDebate #Trump is Breaking Records! So what he's not a polished Politician. Makes me love him even more.  https://t.co/TgOwCHxf3x] should be 1, was 0
+Error: [Passion of the #GOPDebate #ReligiousUpaMovie] should be 1, was 0
+
+Total misclassifications: 37
+
+================================================================================
+SUMMARY
+================================================================================
+Reviews Test Set Accuracy: 90.52%
+Tweets Accuracy: 63.00%
+================================================================================
